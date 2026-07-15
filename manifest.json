@@ -1,0 +1,16 @@
+{
+  "name": "Andrade & Salles Advocacia",
+  "short_name": "Andrade & Salles",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#14213D",
+  "description": "Escritório de advocacia especializado em dívidas bancárias e tributárias, direito trabalhista e liberação de bens bloqueados.",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
